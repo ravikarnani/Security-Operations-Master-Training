@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Security Operations Master Training | Ravi Karnani</title>
+    <meta
+      name="description"
+      content="A dark, interactive cybersecurity, cloud computing, SOC, DFIR, SIEM, XDR, SOAR, monitoring, and log analysis training portal authored by Ravi Karnani."
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true">
+      <canvas id="meshCanvas"></canvas>
+      <div class="grid-glow"></div>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Security Operations Master Training">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <path d="M24 4 40 10v12c0 10.8-6.7 18-16 22C14.7 40 8 32.8 8 22V10L24 4Z" />
+            <path d="M16 25.5 21.5 31 33 17" />
+          </svg>
+        </span>
+        <span>
+          <strong>Security Operations Master Training</strong>
+          <small>Author: Ravi Karnani</small>
+        </span>
+      </a>
+      <nav class="top-actions" aria-label="Primary">
+        <a href="#modules">Modules</a>
+        <a href="#scenario-lab">Scenario Lab</a>
+        <a href="#glossary">Glossary</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Interview-ready security, cloud, SOC and DFIR learning path</p>
+          <h1 id="hero-title">Master the tools, the thinking, and the response flow.</h1>
+          <p>
+            A focused two-hour training module for understanding Security Information and Event Management,
+            Extended Detection and Response, Security Orchestration Automation and Response, monitoring,
+            log analysis, cloud computing, Security Operations Center work, and Digital Forensics and Incident Response.
+          </p>
+          <div class="hero-stats" aria-label="Training summary">
+            <span><strong id="toolCount">0</strong> tool guides</span>
+            <span><strong id="scenarioCount">0</strong> scenarios</span>
+            <span><strong>2 hr</strong> interview sprint</span>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Security telemetry map">
+          <img src="assets/telemetry-map.svg" alt="Security telemetry map with cloud, endpoint, network and response nodes" />
+        </div>
+      </section>
+
+      <section class="control-band" aria-label="Training controls">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m21 21-4.6-4.6m2.1-5.4a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z" />
+          </svg>
+          <input id="searchInput" type="search" placeholder="Search tools, clouds, logs, response steps..." autocomplete="off" />
+        </label>
+        <div class="progress-wrap" aria-label="Learning progress">
+          <span id="progressText">0% complete</span>
+          <div class="progress-track"><span id="progressBar"></span></div>
+        </div>
+        <button id="resetProgress" class="icon-button" type="button" title="Reset progress">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 3-6.7M3 4v6h6" />
+          </svg>
+          Reset
+        </button>
+      </section>
+
+      <section class="layout" id="modules">
+        <aside class="side-nav" aria-label="Module navigation">
+          <h2>Learning Path</h2>
+          <div id="moduleNav"></div>
+        </aside>
+        <div class="content-flow">
+          <div id="modulesRoot"></div>
+        </div>
+      </section>
+
+      <section class="lab-band" id="scenario-lab" aria-labelledby="lab-title">
+        <div>
+          <p class="eyebrow">Scenario Lab</p>
+          <h2 id="lab-title">Practice like an analyst on shift.</h2>
+        </div>
+        <article class="scenario-player">
+          <div class="scenario-player-head">
+            <span id="scenarioTool">Scenario</span>
+            <button id="nextScenario" class="icon-button" type="button" title="Next scenario">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+              Next
+            </button>
+          </div>
+          <h3 id="scenarioTitle"></h3>
+          <p id="scenarioSignal"></p>
+          <details class="answer-box">
+            <summary>Resolution steps</summary>
+            <ol id="scenarioSteps"></ol>
+            <p id="scenarioResult"></p>
+          </details>
+        </article>
+      </section>
+
+      <section class="quiz-band" aria-labelledby="quiz-title">
+        <div>
+          <p class="eyebrow">Interview Sprint</p>
+          <h2 id="quiz-title">Explain it with confidence.</h2>
+        </div>
+        <div id="quizRoot" class="quiz-grid"></div>
+      </section>
+
+      <section class="glossary-band" id="glossary" aria-labelledby="glossary-title">
+        <div>
+          <p class="eyebrow">Full Forms</p>
+          <h2 id="glossary-title">Abbreviations without mystery.</h2>
+        </div>
+        <div id="glossaryRoot" class="glossary-grid"></div>
+      </section>
+
+      <section class="sources-band" id="sources" aria-labelledby="sources-title">
+        <div>
+          <p class="eyebrow">Primary References</p>
+          <h2 id="sources-title">Source links included for future refresh.</h2>
+        </div>
+        <div id="sourcesRoot" class="sources-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Author: Ravi Karnani. Copyright 2026 Ravi Karnani. All rights reserved.</p>
+      <p>Built as a static GitHub Pages-ready training module.</p>
+    </footer>
+
+    <script src="assets/data.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

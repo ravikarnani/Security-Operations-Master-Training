@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Security telemetry map</title>
+  <desc id="desc">A dark map of cloud, endpoint, network, identity, monitoring and response telemetry flowing into a security operations center.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1118"/>
+      <stop offset="0.55" stop-color="#11161f"/>
+      <stop offset="1" stop-color="#07120f"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#46e0b5"/>
+      <stop offset="0.5" stop-color="#f5b84b"/>
+      <stop offset="1" stop-color="#f06aa3"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.22 0 0 0 0 0.95 0 0 0 0 0.75 0 0 0 0.75 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0v34" fill="none" stroke="#9bb4c7" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="620" rx="8" fill="url(#bg)"/>
+  <rect width="900" height="620" fill="url(#grid)"/>
+  <g opacity=".24">
+    <path d="M96 96h706M96 524h706M96 96v428M802 96v428" stroke="#e7f0ee"/>
+    <path d="M180 96 96 180M720 96l82 84M180 524l-84-84M720 524l82-84" stroke="#e7f0ee"/>
+  </g>
+  <g fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" opacity=".78">
+    <path d="M174 156 C278 212 318 252 414 306"/>
+    <path d="M724 162 C640 226 588 250 486 306"/>
+    <path d="M164 454 C260 396 326 378 414 334"/>
+    <path d="M718 458 C632 404 574 378 486 334"/>
+    <path d="M450 120v150"/>
+    <path d="M450 502V354"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="450" cy="310" r="84" fill="#102620" stroke="#46e0b5" stroke-width="3"/>
+    <circle cx="450" cy="310" r="52" fill="#18252d" stroke="#f5b84b" stroke-width="2"/>
+    <path d="M423 315h54M450 288v54" stroke="#f5f7fa" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#f5f7fa">
+    <g>
+      <rect x="84" y="110" width="194" height="92" rx="8" fill="#121b25" stroke="#46e0b5" stroke-opacity=".7"/>
+      <text x="116" y="160">Cloud</text>
+      <text x="116" y="188" font-size="15" font-weight="500" fill="#aebbc7">AWS Azure GCP</text>
+    </g>
+    <g>
+      <rect x="622" y="114" width="194" height="92" rx="8" fill="#121b25" stroke="#f06aa3" stroke-opacity=".72"/>
+      <text x="654" y="164">Endpoint</text>
+      <text x="654" y="192" font-size="15" font-weight="500" fill="#aebbc7">EDR XDR DFIR</text>
+    </g>
+    <g>
+      <rect x="78" y="408" width="214" height="94" rx="8" fill="#121b25" stroke="#f5b84b" stroke-opacity=".72"/>
+      <text x="112" y="462">Network</text>
+      <text x="112" y="490" font-size="15" font-weight="500" fill="#aebbc7">Firewall DNS Packets</text>
+    </g>
+    <g>
+      <rect x="612" y="410" width="214" height="94" rx="8" fill="#121b25" stroke="#46e0b5" stroke-opacity=".72"/>
+      <text x="646" y="464">Response</text>
+      <text x="646" y="492" font-size="15" font-weight="500" fill="#aebbc7">SOAR Playbooks</text>
+    </g>
+    <g>
+      <rect x="336" y="54" width="228" height="88" rx="8" fill="#121b25" stroke="#8ed1ff" stroke-opacity=".72"/>
+      <text x="380" y="104">Identity</text>
+      <text x="380" y="130" font-size="15" font-weight="500" fill="#aebbc7">Users Roles Tokens</text>
+    </g>
+    <g>
+      <rect x="326" y="490" width="248" height="86" rx="8" fill="#121b25" stroke="#f5b84b" stroke-opacity=".72"/>
+      <text x="362" y="540">Monitoring</text>
+      <text x="362" y="566" font-size="15" font-weight="500" fill="#aebbc7">Metrics Logs Traces</text>
+    </g>
+  </g>
+  <g fill="#46e0b5">
+    <circle cx="174" cy="156" r="7"/>
+    <circle cx="724" cy="162" r="7" fill="#f06aa3"/>
+    <circle cx="164" cy="454" r="7" fill="#f5b84b"/>
+    <circle cx="718" cy="458" r="7"/>
+    <circle cx="450" cy="120" r="7" fill="#8ed1ff"/>
+    <circle cx="450" cy="502" r="7" fill="#f5b84b"/>
+  </g>
+</svg>
